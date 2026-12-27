@@ -1,0 +1,238 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/tyapography/tyapography.scss" as *;
+
+.technologypartners {
+  padding: 100px 0;
+  .technologypartners-container {
+    padding: 0 64px;
+    max-width: 1640px;
+    margin: 0 auto;
+    @media (max-width: 1024px) {
+      padding: 0 20px;
+    }
+    .upper-heading {
+      padding-bottom: 48px;
+      padding-bottom: 48px;
+      justify-content: space-between;
+      align-items: center;
+      display: flex;
+      .upper-left-content {
+        @media (max-width: 576px) {
+          max-width: 382.76px;
+        }
+        h2 {
+          color: $color-black100;
+          font-weight: 700;
+          line-height: 1.5;
+          font-size: 42px;
+          @media (max-width: 1024px) {
+            max-width: 830px;
+          }
+        }
+        p {
+          @include font-18;
+          max-width: 650px;
+        }
+      }
+      .right-content {
+        a {
+          button {
+            color: $color-white;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 1.5;
+            padding: 10px 20px;
+            background-color: $color-black100;
+            border: 1px solid transparent;
+            border-radius: 99px;
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+            span {
+              text-align: center;
+              display: contents;
+              div {
+                max-height: 24px;
+              }
+            }
+            &:hover {
+              color: $color-black100;
+              background-color: #a8dd15;
+            }
+          }
+        }
+      }
+    }
+    .primexm-grid-items {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      @media (max-width: 1024px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .PrimeXM-section {
+        padding: 16px;
+        border-radius: 12px;
+        background-color: #fff;
+        position: relative;
+        transition: 0.3s ease-in-out;
+
+        .PrimeXM-topLogo {
+          background-color: #f0f2ec;
+          border-radius: 99px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 128px;
+          height: 128px;
+          top: -26px;
+          right: -26px;
+          position: absolute;
+
+          .PrimeXM-topLogo-align {
+            padding: 12px;
+            background-color: #fff;
+            border: 0.5px solid #f3f4f6;
+            border-radius: 99px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 97px;
+            height: 97px;
+
+            img {
+              object-fit: contain;
+              border-radius: 6px;
+              max-width: 100%;
+              max-height: 100%;
+              display: block;
+            }
+          }
+        }
+
+        span {
+          color: $color-black700;
+          font-weight: 500;
+          font-size: 11px;
+          padding: 3px 10px;
+          background-color: #f4f5f0;
+          border-radius: 99px;
+          width: fit-content;
+          z-index: 10;
+          position: relative;
+        }
+
+        h3 {
+          color: $color-black;
+          @include font-24;
+          margin: 8px 0 0 0;
+        }
+
+        p {
+          color: $color-black700;
+          @include font-16;
+          min-height: 48px;
+          margin: 0 0 20px;
+        }
+
+        ul {
+          display: flex;
+          gap: 16px;
+          padding: 0 0 20px 0;
+          flex-direction: column;
+
+          li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: $color-black700;
+            @include font-16;
+          }
+        }
+
+        .PrimeXM-text {
+          color: $color-black700;
+          @include font-14;
+          padding: 6px 10px;
+          background-color: #fff;
+          border: 1px solid #00000014;
+          border-radius: 99px;
+          width: fit-content;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+
+          svg {
+            width: 16px;
+            height: 16px;
+          }
+        }
+
+        .PrimeXM-button {
+          padding: 20px 0 0;
+
+          button {
+            color: #fff;
+            font-weight: 500;
+            line-height: 1.5;
+            padding: 8px 20px;
+            background-color: $color-black100;
+            border: 1px solid transparent;
+            border-radius: 99px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+            width: 100%;
+
+            span {
+              text-align: center;
+              display: contents;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+              overflow: hidden;
+              color: #fff;
+              font-size: 16px;
+              .searchbar-right-icon {
+                background-color: #a8dd15;
+                border-radius: 99px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 28px;
+                height: 28px;
+
+                svg {
+                  color: #000;
+                }
+              }
+            }
+
+            &:hover {
+              background-color: #a8dd15;
+              color: $color-black100;
+
+              span {
+                color: $color-black;
+                .searchbar-right-icon {
+                  background-color: #fff;
+                }
+              }
+            }
+          }
+        }
+
+        &:hover {
+          transform: translateY(-8px) scale(1.02);
+        }
+      }
+    }
+  }
+}
